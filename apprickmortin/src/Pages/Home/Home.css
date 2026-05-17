@@ -1,0 +1,119 @@
+/* Home.css */
+body {
+  margin: 0;
+  background-color: #0d0d0d;
+}
+
+.home-container {
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(180deg, #000 0%, #1a1a1a 100%);
+}
+
+.main-title {
+  font-size: 3.5rem;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+.main-title span {
+  color: #97ce4c; /* Verde Rick */
+}
+
+/* Buscador */
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: 1px solid #333;
+  background: #222;
+  color: white;
+  outline: none;
+}
+
+.search-box button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background: #00b5cc; /* Azul Morty */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Grid de Personajes */
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.char-card {
+  background: #1f1f1f;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  border: 1px solid #333;
+}
+
+.char-card:hover {
+  transform: translateY(-10px);
+  border-color: #97ce4c;
+}
+
+.char-card img {
+  width: 100%;
+  height: auto;
+}
+
+.char-info {
+  padding: 15px;
+}
+
+.char-info h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+}
+
+.char-info p {
+  font-size: 0.85rem;
+  margin: 5px 0;
+  color: #aaa;
+}
+
+.char-info span {
+  color: #00b5cc;
+}
+
+.status-text {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 1.5rem;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}

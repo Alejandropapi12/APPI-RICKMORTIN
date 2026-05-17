@@ -1,0 +1,74 @@
+.rick-header {
+    background-color: #000000;
+    border-bottom: 2px solid #97ce4c; /* Borde verde portal */
+    padding: 15px 40px;
+    box-shadow: 0 0 20px rgba(151, 206, 76, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Tipografía estilo logo */
+.logo-area h1 {
+    color: #00b5cc; /* Azul Morty */
+    margin: 0;
+    font-size: 1.8rem;
+    font-family: 'Arial Black', sans-serif;
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-area h1 span {
+    color: #97ce4c; /* Verde Rick */
+    font-size: 1rem;
+}
+
+/* Efecto de Portal pequeño al lado del logo */
+.portal-ring {
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle, #97ce4c, #e8ffb1);
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 10px #97ce4c;
+    animation: rotatePortal 3s linear infinite;
+}
+
+@keyframes rotatePortal {
+    from { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(180deg) scale(1.1); }
+    to { transform: rotate(360deg) scale(1); }
+}
+
+/* Etiqueta de Dimensión */
+.dimension-tag {
+    background: rgba(151, 206, 76, 0.1);
+    color: #97ce4c;
+    padding: 5px 15px;
+    border: 1px solid #97ce4c;
+    border-radius: 20px;
+    font-family: monospace;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .logo-area h1 {
+        font-size: 1.4rem;
+    }
+}
